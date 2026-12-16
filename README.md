@@ -12,6 +12,8 @@ NotNet is an experimental Python application created to demonstrate Windows star
 >
 > Use only in an isolated, disposable testing environment with explicit authorization.
 
+[Download](https://github.com/ariakr1394/NotNet/releases/tag/main)
+
 ---
 
 ## 📌 Features
