@@ -63,9 +63,9 @@ Do not execute it on computers belonging to other people, organizations, schools
 If you have executed NotNet and want to remove it:
 
 1. Open **Windows Task Manager** (`Ctrl + Shift + Esc`).
-2. Find the running `virus.exe` process and terminate it.
+2. Find the running `NotNet.exe` process and terminate it.
 3. Press `Win + R`, type `shell:startup`, and press Enter.
-4. Locate `virus.exe` in the Startup folder and delete it.
+4. Locate `NotNet.exe` in the Startup folder and delete it.
 5. Restart Windows and verify that normal network connectivity has been restored.
 
 **Important:** If your executable has a different filename, use that filename instead of `virus.exe`.
